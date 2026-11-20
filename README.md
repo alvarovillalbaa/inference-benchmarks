@@ -1,5 +1,9 @@
 # inference-benchmarks
 
+<!-- project-family:start -->
+> **Project family:** [AI Research Lab](https://github.com/alvarovillalbaa#ai-research-lab) · **Area:** Inference benchmarks
+<!-- project-family:end -->
+
 Last updated: 2026-11-10
 
 Measure inference workloads against compatible endpoints or runtime adapters, independently of who serves the model.
