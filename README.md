@@ -4,13 +4,15 @@
 > **Project family:** [AI Research Lab](https://github.com/alvarovillalbaa#ai-research-lab) · **Area:** Inference benchmarks
 <!-- project-family:end -->
 
-Last updated: 2026-11-10
+Last updated: 2026-12-26
 
 Measure inference workloads against compatible endpoints or runtime adapters, independently of who serves the model.
 
 **Status: planned.** This repository contains the product boundary, target
 interfaces, inherited requirements, and a scoped implementation backlog. It has
 no executable engine or installable package.
+
+[Paired decision workload](docs/specs/decision-workload.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
 
 ## Independent consumer
 

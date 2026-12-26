@@ -1,9 +1,11 @@
 # Inference benchmarking specification
 
-Last updated: 2026-11-10
+Last updated: 2026-12-26
 
 Status: planned. No workload runner, network transport, metric implementation,
 or installable package exists yet.
+
+[Paired decision workload](decision-workload.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
 
 ## Consumer and target interface
 
