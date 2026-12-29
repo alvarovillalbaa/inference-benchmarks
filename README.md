@@ -12,7 +12,7 @@ Measure inference workloads against compatible endpoints or runtime adapters, in
 interfaces, inherited requirements, and a scoped implementation backlog. It has
 no executable engine or installable package.
 
-[Paired decision workload](docs/specs/decision-workload.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
+[Paired decision workload](docs/specs/decision-workload.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/training-factory/README.md)
 
 ## Independent consumer
 
