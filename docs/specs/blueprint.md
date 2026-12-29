@@ -3,7 +3,7 @@
 Last updated: 2026-11-10
 
 Status: planned. Derived from the measurement portion of original Lab section
-17. The [relocation map](../sources/repository-expansion-map.json) identifies
+17. The [relocation map](../provenance/repository-expansion-map.json) identifies
 the mixed source and its preserved snapshot.
 
 ## Measurement first

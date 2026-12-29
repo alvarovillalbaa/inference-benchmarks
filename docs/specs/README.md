@@ -55,4 +55,4 @@ quality evaluation; this repository does not duplicate Open Evals' evaluator
 engine. Model-serving and Lab are optional consumers, not runtime prerequisites.
 
 [Blueprint](blueprint.md) · [Backlog](backlog.md) ·
-[Source history](../sources/README.md)
+[Source history](../../SOURCES.md)
