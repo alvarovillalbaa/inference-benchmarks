@@ -1,6 +1,6 @@
 # Decision workload and confirmation protocol
 
-[Benchmark contract](README.md) · [Discovery A](https://github.com/alvarovillalbaa/model-architectures/blob/main/docs/specs/decision-model.md) · [Runtime evidence](https://github.com/alvarovillalbaa/model-serving/blob/main/docs/specs/decision-runtime.md) · [Research controller](https://github.com/alvarovillalbaa/research-controller/blob/main/docs/specs/discovery-goals.md) · [Program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
+[Benchmark contract](README.md) · [Discovery A](https://github.com/alvarovillalbaa/model-architectures/blob/main/docs/specs/decision-model.md) · [Runtime evidence](https://github.com/alvarovillalbaa/model-serving/blob/main/docs/specs/decision-runtime.md) · [Research controller](https://github.com/alvarovillalbaa/research-controller/blob/main/docs/specs/discovery-goals.md) · [Program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/training-factory/README.md)
 
 **Proposed protocol v1.** There is no runner or performance result yet. Test simultaneous improvement in predictive quality, latency and economic cost. Freeze one operating point per system, the comparator, input population, tolerances, split hashes, seeds, statistical plan and resource caps before confirmation.
 

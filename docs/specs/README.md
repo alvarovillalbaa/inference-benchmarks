@@ -5,7 +5,7 @@ Last updated: 2026-12-26
 Status: planned. No workload runner, network transport, metric implementation,
 or installable package exists yet.
 
-[Paired decision workload](decision-workload.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/program.md)
+[Paired decision workload](decision-workload.md) · [AI Lab research program](https://github.com/alvarovillalbaa/ai-lab/blob/main/docs/research/training-factory/README.md)
 
 ## Consumer and target interface
 
@@ -55,4 +55,4 @@ quality evaluation; this repository does not duplicate Open Evals' evaluator
 engine. Model-serving and Lab are optional consumers, not runtime prerequisites.
 
 [Blueprint](blueprint.md) · [Backlog](backlog.md) ·
-[Source history](../sources/README.md)
+[Source history](../../SOURCES.md)
